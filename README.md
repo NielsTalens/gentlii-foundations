@@ -58,7 +58,7 @@ It reads source files from `product-definitions/foundations-input`, extracts tex
 - [Tests](#tests)
 
 ## Module Functionality
-
+`
 The CLI exposes three user-facing modules:
 
 - `foundations`

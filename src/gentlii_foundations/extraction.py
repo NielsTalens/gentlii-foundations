@@ -15,6 +15,8 @@ def extract_documents(paths: list[Path]) -> list[ExtractedDocument]:
             text = extract_docx_text(path)
         elif path.suffix.lower() == ".pdf":
             text = extract_pdf_text(path)
+        elif path.suffix.lower() == ".md":
+            text = path.read_text(encoding="utf-8")
         else:
             continue
         documents.append(ExtractedDocument(path=path, title=path.name, text=text))
